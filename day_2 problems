@@ -58,6 +58,71 @@ System.out.println("RT 1: " + RT1 + " | RT 2: " + RT2);
     System.out.println("discrt: " + d + " | Nature: Complex (No Real RTs)");
 }
             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ System.out.print("Enter Room- s d u: ");
+        char room = sc.next().toUpperCase().charAt(0);
+
+              System.out.print("Nights: ");
+              int nights = sc.nextInt();
+
+              System.out.print("Peak Season : ");
+             boolean peakSeason = sc.nextBoolean();
+
+              System.out.print("Weekend : ");
+             boolean weekend = sc.nextBoolean();
+
+                 System.out.print("Breakfast : ");
+                boolean breakfast = sc.nextBoolean();
+
+              double baseRate = 0;
+
+            switch (room) {
+                case 'S':
+                    baseRate = 2500;
+                    break;
+                case 'D':
+                    baseRate = 4000;
+                    break;
+                case 'U':
+                    baseRate = 7000;
+                    break;
+                default:
+                    System.out.println("Invalid Room Type");
+                    return;
+                      }
+
+             if (peakSeason) {
+                 baseRate += baseRate * 0.25;
+                  }
+
+             if (weekend) {
+                 baseRate += 500;
+                  }
+
+             if (breakfast) {
+                 baseRate += 350;
+                  }
+
+        double total = baseRate * nights;
+
+        System.out.printf("Night Rs %.2f%n", baseRate);
+        System.out.printf("%d-Night Total: Rs %.2f%n", nights, total);
         }
 
 
