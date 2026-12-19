@@ -1,0 +1,80 @@
+import java.util.Scanner;
+
+public class cpgmi_2 {
+
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int score = 780;
+        double income = 900000;
+        double debt = 32;
+
+        String decision;
+
+        if (score < 600) {
+            decision = "Rejected";
+        } else if (score >= 750 && debt <= 40) {
+            decision = "Approved (Prime 9.0%)";
+        } else if (score >= 600 && score <= 749 && debt <= 35 && income >= 400000) {
+            decision = "Approved (Standard 11.5%)";
+        } else {
+            decision = "Manual Review";
+        }
+
+        System.out.println("Loan Decision" + decision);
+
+    
+
+
+
+
+
+
+
+    
+
+        double a = sc.nextDouble();
+        double b = sc.nextDouble();
+        double c = sc.nextDouble();
+
+      
+            double d = b * b - 4 * a * c;
+
+            if (d > 0) {
+    double RT1 = (-b + Math.sqrt(d)) / (2 * a);
+        double RT2 = (-b - Math.sqrt(d)) / (2 * a);
+System.out.println("discrt: " + d + " |Two Real RTs");
+System.out.println("RT 1: " + RT1 + " | RT 2: " + RT2);
+
+} else if (d == 0) {
+    double RT = -b / (2 * a);
+
+    System.out.println("discrt: " + d + " | Nature: One Repeated Real RT");
+    System.out.println("RT: " + RT);
+
+} else {
+    System.out.println("discrt: " + d + " | Nature: Complex (No Real RTs)");
+}
+            
+        }
+
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
